@@ -3,8 +3,8 @@ pandas
 torch
 transformers>=4.51
 sentence-transformers
+accelerate
 joblib
 tqdm
-chardet
 scikit-learn
 scipy

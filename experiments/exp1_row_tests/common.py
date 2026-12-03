@@ -4,24 +4,7 @@ import os
 import tempfile
 import joblib
 import numpy as np
-import pandas as pd
-from experiments.shared.utils import find_delimiter, content_embeddings
-
-def load_table(path):
-    delimiter = find_delimiter(str(path))
-
-    try:
-        df = pd.read_csv(path, sep=delimiter, dtype=str)
-
-    except pd.errors.ParserError as e:
-        raise ValueError(f"Error parsing CSV file: {path}\nDetected delimiter: {delimiter!r}\nOriginal error: {e}") from e
-
-    df = df.dropna(axis=1, how="all").dropna(how="all")
-
-    if df.empty:
-        raise ValueError(f"Empty table: {path}")
-
-    return df
+from experiments.shared.utils import load_table, content_embeddings
 
 def table_vector(embeddings):
     x = np.asarray(embeddings, dtype=np.float64)
