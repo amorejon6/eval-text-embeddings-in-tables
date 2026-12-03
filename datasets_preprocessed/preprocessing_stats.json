@@ -1,0 +1,23 @@
+{
+    "wikitables": {
+        "total_tables": 50000,
+        "modified_tables": 1059,
+        "unmodified_tables": 48941,
+        "total_replacements": 158278,
+        "modified_tables_percentage": 2.118
+    },
+    "dublin": {
+        "total_tables": 423,
+        "modified_tables": 1,
+        "unmodified_tables": 422,
+        "total_replacements": 16,
+        "modified_tables_percentage": 0.2364
+    },
+    "sensors": {
+        "total_tables": 104,
+        "modified_tables": 0,
+        "unmodified_tables": 104,
+        "total_replacements": 0,
+        "modified_tables_percentage": 0.0
+    }
+}
