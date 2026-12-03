@@ -1,0 +1,15 @@
+{
+  "total_terms": 39954,
+  "single_words": 14592,
+  "excluded_terms": 25362,
+  "exactly_1": 0,
+  "below_1_5": 102,
+  "below_2": 1230,
+  "at_most_2": 1372,
+  "selected": 1000,
+  "min_selected": 1.07,
+  "max_selected": 1.91,
+  "source_sha256": "0b4082dbd38585b0ee1fd258145b7a50592f8d0d98e5fc6b6844ceef3cd8ecc8",
+  "source_url": "https://raw.githubusercontent.com/ArtsEngine/concreteness/master/Concreteness_ratings_Brysbaert_et_al_BRM.txt",
+  "selection": "Conc.M ascending, Word ascending; Bigram=0; no whitespace"
+}
