@@ -1,0 +1,10 @@
+numpy
+pandas
+torch
+transformers>=4.51
+sentence-transformers
+joblib
+tqdm
+chardet
+scikit-learn
+scipy
