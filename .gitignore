@@ -223,3 +223,6 @@ datasets_preprocessed/dublin/
 
 # TO-DO Provisional
 results/
+
+# Local tests
+tests/
